@@ -5,12 +5,12 @@ use Illuminate\Support\Facades\Route;
 
 /*
 |--------------------------------------------------------------------------
-| API Routes
+| Routes API
 |--------------------------------------------------------------------------
 |
-| Here is where you can register API routes for your application. These
-| routes are loaded by the RouteServiceProvider within a group which
-| is assigned the "api" middleware group. Enjoy building your API!
+| Ce fichier contient les routes API de votre application.
+| Ces routes sont chargées par le RouteServiceProvider dans un groupe
+| qui utilise le middleware "api".
 |
 */
 
@@ -19,9 +19,9 @@ Route::middleware('auth:sanctum')->get('/user', function (Request $request) {
 });
 
 Route::group(['middleware' => 'auth:sanctum'], function() {
-    // Task 12: Manage tasks with endpoint /api/v1/tasks/*****.
-    // Keep in mind that prefix should be /api/v1.
-    // Add ONE line to assign 5 resource routes to TaskController
-    // Put one code line here below
+    // TÂCHE 12 : gérez les tâches (tasks) avec l'endpoint /api/v1/tasks/*****
+    // Le préfixe doit être /api/v1
+    // Ajoutez UNE ligne pour assigner les 5 routes resource au TaskController
+    // Votre code ici
 
 });

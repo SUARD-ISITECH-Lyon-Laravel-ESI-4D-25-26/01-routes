@@ -9,7 +9,7 @@ use Illuminate\Http\Request;
 class TaskController extends Controller
 {
     /**
-     * Display a listing of the resource.
+     * Affiche la liste des ressources.
      *
      * @return \Illuminate\Http\Response
      */
@@ -24,7 +24,7 @@ class TaskController extends Controller
     }
 
     /**
-     * Display the specified resource.
+     * Affiche la ressource spécifiée.
      *
      * @param  \App\Models\Task  $task
      * @return \Illuminate\Http\Response
@@ -35,7 +35,7 @@ class TaskController extends Controller
     }
 
     /**
-     * Update the specified resource in storage.
+     * Met à jour la ressource spécifiée en base de données.
      *
      * @param  \Illuminate\Http\Request  $request
      * @param  \App\Models\Task  $task
@@ -47,7 +47,7 @@ class TaskController extends Controller
     }
 
     /**
-     * Remove the specified resource from storage.
+     * Supprime la ressource spécifiée.
      *
      * @param  \App\Models\Task  $task
      * @return \Illuminate\Http\Response

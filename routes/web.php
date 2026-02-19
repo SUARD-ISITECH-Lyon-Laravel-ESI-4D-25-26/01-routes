@@ -4,80 +4,80 @@ use Illuminate\Support\Facades\Route;
 
 /*
 |--------------------------------------------------------------------------
-| Web Routes
+| Routes Web
 |--------------------------------------------------------------------------
 |
-| Here is where you can register web routes for your application. These
-| routes are loaded by the RouteServiceProvider within a group which
-| contains the "web" middleware group. Now create something great!
+| Ce fichier contient les routes web de votre application.
+| Ces routes sont chargées par le RouteServiceProvider dans un groupe
+| qui utilise le middleware "web".
 |
 */
 
-// Task 1: point the main "/" URL to the HomeController method "index"
-// Put one code line here below
+// TÂCHE 1 : faites pointer l'URL principale "/" vers la méthode "index" du HomeController
+// Votre code ici
 
 
-// Task 2: point the GET URL "/user/[name]" to the UserController method "show"
-// It doesn't use Route Model Binding, it expects $name as a parameter
-// Put one code line here below
+// TÂCHE 2 : faites pointer l'URL GET "/user/[name]" vers la méthode "show" du UserController
+// Cette route n'utilise pas le Route Model Binding, elle attend $name comme paramètre
+// Votre code ici
 
 
-// Task 3: point the GET URL "/about" to the view
-// resources/views/pages/about.blade.php - without any controller
-// Also, assign the route name "about"
-// Put one code line here below
+// TÂCHE 3 : faites pointer l'URL GET "/about" vers la vue
+// resources/views/pages/about.blade.php — sans passer par un controller
+// Assignez également le nom de route "about"
+// Votre code ici
 
 
-// Task 4: redirect the GET URL "log-in" to a URL "login"
-// Put one code line here below
+// TÂCHE 4 : redirigez l'URL GET "log-in" vers l'URL "login"
+// Votre code ici
 
 
-// Task 5: group the following route sentences below in Route::group()
-// Assign middleware "auth"
-// Put one Route Group code line here below
+// TÂCHE 5 : regroupez les routes ci-dessous dans un Route::group()
+// Assignez le middleware "auth"
+// Votre code ici
 
-    // Tasks inside that Authenticated group:
+    // Tâches à l'intérieur de ce groupe authentifié :
 
-    // Task 6: /app group within a group
-    // Add another group for routes with prefix "app"
-    // Put one Route Group code line here below
+    // TÂCHE 6 : groupe /app à l'intérieur du groupe principal
+    // Ajoutez un autre groupe pour les routes avec le préfixe "app"
+    // Votre code ici
 
-        // Tasks inside that /app group:
-
-
-        // Task 7: point URL /app/dashboard to a "Single Action" DashboardController
-        // Assign the route name "dashboard"
-        // Put one Route Group code line here below
+        // Tâches à l'intérieur du groupe /app :
 
 
-        // Task 8: Manage tasks with URL /app/tasks/***.
-        // Add ONE line to assign 7 resource routes to TaskController
-        // Put one code line here below
-
-    // End of the /app Route Group
+        // TÂCHE 7 : faites pointer l'URL /app/dashboard vers un DashboardController de type "Single Action"
+        // Assignez le nom de route "dashboard"
+        // Votre code ici
 
 
-    // Task 9: /admin group within a group
-    // Add a group for routes with URL prefix "admin"
-    // Assign middleware called "is_admin" to them
-    // Put one Route Group code line here below
+        // TÂCHE 8 : gérez les tâches (tasks) avec l'URL /app/tasks/***
+        // Ajoutez UNE ligne pour assigner les 7 routes resource au TaskController
+        // Votre code ici
+
+    // Fin du groupe /app
 
 
-        // Tasks inside that /admin group:
+    // TÂCHE 9 : groupe /admin à l'intérieur du groupe principal
+    // Ajoutez un groupe pour les routes avec le préfixe "admin"
+    // Assignez le middleware "is_admin" à ces routes
+    // Votre code ici
 
 
-        // Task 10: point URL /admin/dashboard to a "Single Action" Admin/DashboardController
-        // Put one code line here below
+        // Tâches à l'intérieur du groupe /admin :
 
 
-        // Task 11: point URL /admin/stats to a "Single Action" Admin/StatsController
-        // Put one code line here below
+        // TÂCHE 10 : faites pointer l'URL /admin/dashboard vers un Admin/DashboardController de type "Single Action"
+        // Votre code ici
 
 
-    // End of the /admin Route Group
+        // TÂCHE 11 : faites pointer l'URL /admin/stats vers un Admin/StatsController de type "Single Action"
+        // Votre code ici
 
-// End of the main Authenticated Route Group
 
-// One more task is in routes/api.php
+    // Fin du groupe /admin
+
+// Fin du groupe principal authentifié
+
+// Une dernière tâche se trouve dans routes/api.php
 
 require __DIR__.'/auth.php';
